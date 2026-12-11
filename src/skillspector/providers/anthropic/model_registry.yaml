@@ -65,3 +65,19 @@ models:
     context_length: 1000000
     max_output_tokens: 128000
     structured_output: json_schema
+
+  # litellm gateway models (operator)
+  "glm-5.3":
+    context_length: 1000000
+    max_output_tokens: 128000
+    structured_output: json_schema
+
+  "claude-glm-5.3-flash":
+    context_length: 1000000
+    max_output_tokens: 80000
+    structured_output: json_schema
+
+  "claude-minimax-m3":
+    context_length: 1000000
+    max_output_tokens: 80000
+    structured_output: json_schema
